@@ -71,7 +71,7 @@
 
 ---
 
-### Persona 3: Menú Público, QR y Worker Pool
+### Persona 3: Menú Público, QR y Worker Pool (@Juanchix)
 
 **Endpoints:**
 - `GET /api/v1/menu/:slug`
