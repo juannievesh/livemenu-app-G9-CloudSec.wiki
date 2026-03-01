@@ -41,3 +41,5 @@ Authorization: Bearer <jwt_token>
 - ProcessPoolExecutor para CPU-bound (procesamiento de imágenes)
 - Graceful shutdown con SIGTERM/SIGINT
 
+## Diagrama de Aruitectura
+<img width="1033" height="1088" alt="Diagrama de Arquitectura - LiveMenu drawio" src="https://github.com/user-attachments/assets/c85724ba-0d0b-4e1c-b917-6358f2362538" />
