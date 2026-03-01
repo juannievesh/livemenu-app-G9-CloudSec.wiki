@@ -21,7 +21,7 @@
 
 - **Backend:** FastAPI application
 - **Database:** PostgreSQL
-- **Frontend:** (Por definir)
+- **Frontend:** React + Vite
 
 ### Variables de Entorno
 
